@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": "74ad",
+      "name": "Elden ring ",
+      "price": 50000000,
+      "description": "Hay "
+    },
+    {
+      "id": "986e",
+      "name": "Arknight Endfield",
+      "price": 90000000,
+      "description": "Sắp ra "
+    }
+  ]
+}
